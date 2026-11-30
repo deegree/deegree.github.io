@@ -12,6 +12,8 @@ This is the official user documentation ("handbook") for deegree webservices.
 
 ### deegree webservices 3.6
 
+* 3.6.16 Released November 27, 2026 &#124; [HTML](https://download.deegree.org/documentation/3.6.16/html/) &#124; [PDF](https://download.deegree.org/documentation/3.6.16/deegree-webservices.pdf)
+* 3.6.15 Released November 20, 2026 &#124; [HTML](https://download.deegree.org/documentation/3.6.15/html/) &#124; [PDF](https://download.deegree.org/documentation/3.6.15/deegree-webservices.pdf)
 * 3.6.14 Released November 3, 2026 &#124; [HTML](https://download.deegree.org/documentation/3.6.14/html/) &#124; [PDF](https://download.deegree.org/documentation/3.6.14/deegree-webservices.pdf)
 * 3.6.13 Released October 3, 2026 &#124; [HTML](https://download.deegree.org/documentation/3.6.13/html/) &#124; [PDF](https://download.deegree.org/documentation/3.6.13/deegree-webservices.pdf)
 * 3.6.12 Released September 7, 2026 &#124; [HTML](https://download.deegree.org/documentation/3.6.12/html/) &#124; [PDF](https://download.deegree.org/documentation/3.6.12/deegree-webservices.pdf)
