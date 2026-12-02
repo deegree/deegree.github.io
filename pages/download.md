@@ -16,21 +16,21 @@ deegree is distributed as WAR files, and Docker images. Follow these installatio
 
 # Stable releases (current versions)
 
-## deegree webservices 3.6.14 (stable)
+## deegree webservices 3.6.16 (stable)
 
-This is the latest stable version (released November 3, 2026).
+This is the latest stable version (released November 27, 2026).
 
 * Docker Image:  
   Download the official Docker Image from Docker Hub. Ready to use container with **OpenJDK 17** and Apache Tomcat 10.1.  
   [Pull Docker Image](https://hub.docker.com/r/deegree/deegree3-docker/tags?page=1&name=3.6)
 * Java Web Archive (.war):  
   Generic Java Web archive. In order to use it, you need to have a Java Servlet 6.0 container and **Java 17** installed on your machine.  
-  [Download WAR](https://repo.deegree.org/content/repositories/public/org/deegree/deegree-webservices/3.6.14/deegree-webservices-3.6.14.war)
+  [Download WAR](https://repo.deegree.org/content/repositories/public/org/deegree/deegree-webservices/3.6.16/deegree-webservices-3.6.16.war)
 * GML Tools CLI (.jar):  
   Commandline tools for deegree. In order to use it, you need to have **Java 17** installed on your machine.  
-  [Download JAR](https://repo.deegree.org/repository/releases/org/deegree/deegree-tools-gml/3.6.14/deegree-tools-gml-3.6.14.jar)
+  [Download JAR](https://repo.deegree.org/repository/releases/org/deegree/deegree-tools-gml/3.6.16/deegree-tools-gml-3.6.16.jar)
 
-[Changelog](https://github.com/deegree/deegree3/releases/tag/deegree-3.6.14) | [User handbook](https://download.deegree.org/documentation/3.6.14/html/) | [Installation](https://download.deegree.org/documentation/3.6.14/html/index.html#anchor-installation) | [Upgrade Guide](https://github.com/deegree/deegree3/wiki/Upgrading-deegree-webservices#from-35x-to-360)
+[Changelog](https://github.com/deegree/deegree3/releases/tag/deegree-3.6.16) | [User handbook](https://download.deegree.org/documentation/3.6.16/html/) | [Installation](https://download.deegree.org/documentation/3.6.16/html/index.html#anchor-installation) | [Upgrade Guide](https://github.com/deegree/deegree3/wiki/Upgrading-deegree-webservices#from-35x-to-360)
 
 ## deegree webservices 3.5.18 (stable)
 
@@ -98,6 +98,8 @@ We are recommending to update to the most recent stable version of deegree. The 
 <span style="text-decoration: underline;">**WARNING:**</span> These archived versions are only provided for software development purposes, e.g. comparing differences in behavior between earlier deegree versions, and should in <span style="text-decoration: underline;">no</span> circumstance be used for new installations in production environments!
 
 {% capture accordion_body %}
+* 3.6.15 Released November 20, 2026 &#124; [WAR](https://repo.deegree.org/content/repositories/public/org/deegree/deegree-webservices/3.6.15/deegree-webservices-3.6.15.war) &#124; [Changelog](https://github.com/deegree/deegree3/releases/tag/deegree-3.6.15)
+* 3.6.14 Released November 3, 2026 &#124; [WAR](https://repo.deegree.org/content/repositories/public/org/deegree/deegree-webservices/3.6.14/deegree-webservices-3.6.14.war) &#124; [Changelog](https://github.com/deegree/deegree3/releases/tag/deegree-3.6.14)
 * 3.6.13 Released October 3, 2026 &#124; [WAR](https://repo.deegree.org/content/repositories/public/org/deegree/deegree-webservices/3.6.13/deegree-webservices-3.6.13.war) &#124; [Changelog](https://github.com/deegree/deegree3/releases/tag/deegree-3.6.13)
 * 3.6.12 Released September 7, 2026 &#124; [WAR](https://repo.deegree.org/content/repositories/public/org/deegree/deegree-webservices/3.6.12/deegree-webservices-3.6.12.war) &#124; [Changelog](https://github.com/deegree/deegree3/releases/tag/deegree-3.6.12)
 * 3.6.11 Released August 6, 2026 &#124; [WAR](https://repo.deegree.org/content/repositories/public/org/deegree/deegree-webservices/3.6.11/deegree-webservices-3.6.11.war) &#124; [Changelog](https://github.com/deegree/deegree3/releases/tag/deegree-3.6.11)
