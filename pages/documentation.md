@@ -12,6 +12,7 @@ This is the official user documentation ("handbook") for deegree webservices.
 
 ### deegree webservices 3.6
 
+* 3.6.17 Released December 9, 2026 &#124; [HTML](https://download.deegree.org/documentation/3.6.17/html/) &#124; [PDF](https://download.deegree.org/documentation/3.6.17/deegree-webservices.pdf)
 * 3.6.16 Released November 27, 2026 &#124; [HTML](https://download.deegree.org/documentation/3.6.16/html/) &#124; [PDF](https://download.deegree.org/documentation/3.6.16/deegree-webservices.pdf)
 * 3.6.15 Released November 20, 2026 &#124; [HTML](https://download.deegree.org/documentation/3.6.15/html/) &#124; [PDF](https://download.deegree.org/documentation/3.6.15/deegree-webservices.pdf)
 * 3.6.14 Released November 3, 2026 &#124; [HTML](https://download.deegree.org/documentation/3.6.14/html/) &#124; [PDF](https://download.deegree.org/documentation/3.6.14/deegree-webservices.pdf)
@@ -132,6 +133,7 @@ This is the official user documentation ("handbook") for deegree webservices.
 -->
 ### deegree ogcapi 2.0
 
+* 2.0.10  Released December 10, 2026 &#124; [HTML](https://download.deegree.org/ogcapi/documentation/2.0.10/html/) &#124; [PDF](https://download.deegree.org/ogcapi/documentation/2.0.10/deegree-ogcapi.pdf)
 * 2.0.9  Released November 7, 2026 &#124; [HTML](https://download.deegree.org/ogcapi/documentation/2.0.9/html/) &#124; [PDF](https://download.deegree.org/ogcapi/documentation/2.0.9/deegree-ogcapi.pdf)
 * 2.0.8  Released October 4, 2026 &#124; [HTML](https://download.deegree.org/ogcapi/documentation/2.0.8/html/) &#124; [PDF](https://download.deegree.org/ogcapi/documentation/2.0.8/deegree-ogcapi.pdf)
 * 2.0.7  Released August 10, 2026 &#124; [HTML](https://download.deegree.org/ogcapi/documentation/2.0.7/html/) &#124; [PDF](https://download.deegree.org/ogcapi/documentation/2.0.7/deegree-ogcapi.pdf)
